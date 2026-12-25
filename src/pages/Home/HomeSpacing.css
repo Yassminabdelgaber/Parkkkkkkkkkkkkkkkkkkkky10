@@ -1,0 +1,61 @@
+/* HOME PAGE — spacing rhythm pass (V23).
+   Scoped to Home sections so legal and request pages keep their own layouts. */
+
+/* Keep consistent breathing room between the main content blocks. */
+.home-page > section + section {
+  scroll-margin-top: 76px;
+}
+
+@media (min-width: 761px) {
+  .home-page .owner-intro__heading {
+    margin-bottom: clamp(34px, 4vw, 48px);
+  }
+}
+
+@media (max-width: 760px) {
+  .home-page .owner-intro,
+  .home-page .owner-steps {
+    padding-block: clamp(64px, 9vw, 76px);
+  }
+
+  .home-page .owner-intro__heading {
+    margin-bottom: 28px;
+  }
+
+  .home-page .owner-steps__inner {
+    gap: 26px;
+  }
+
+  .home-page .dl__inner {
+    row-gap: clamp(18px, 5vw, 28px);
+  }
+}
+
+@media (max-width: 560px) {
+  .home-page .owner-intro,
+  .home-page .owner-steps {
+    padding-block: 60px;
+  }
+
+  .home-page .owner-intro__heading {
+    margin-bottom: 24px;
+  }
+
+  .home-page .owner-steps__inner {
+    gap: 22px;
+  }
+
+  .home-page .dl {
+    padding-block: 44px 56px;
+  }
+
+  .home-page .dl__inner {
+    row-gap: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page > section {
+    scroll-behavior: auto;
+  }
+}
